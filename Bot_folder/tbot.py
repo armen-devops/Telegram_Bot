@@ -16,7 +16,7 @@ if not TOKEN:
     raise SystemExit("TOKEN is missing in .env")
 bot = TeleBot(TOKEN)
 
-PHOTO = Path(__file__).parent / "exchange-rate.jpg"
+PHOTO = Path(__file__).parent.parent / "Photo/exchange-rate.jpg"
 TZ = ZoneInfo("Asia/Yerevan")
 STATE_TTL = 300
 ERROR_TEXT = "⚠️ Couldn't load rates, try again in a minute."
