@@ -2,6 +2,12 @@
 
 A Telegram bot that shows up-to-date bank exchange rates in Armenia. It scrapes [rate.am](https://rate.am) with Selenium (headless Chrome) and lets you check rates and convert currencies right from the chat.
 
+## 📸 Bot Preview
+
+![Telegram Rate Bot Preview](Photo/bot_preview.jpg)
+*(Shows the `/start` menu, live `/rates`, the guided `/convert` flow, and the `/help` menu)*
+
+
 ## ✨ Features
 
 - 📊 Live bank **buy / sell** rates for **USD / EUR / RUR** against **AMD**, with an "Updated" timestamp
