@@ -1,4 +1,6 @@
-import logging, threading, time
+import logging
+import threading
+import time
 
 from selenium import webdriver
 from selenium.webdriver.common.by import By
