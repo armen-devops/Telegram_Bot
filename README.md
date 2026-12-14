@@ -4,8 +4,7 @@ A Telegram bot that shows up-to-date bank exchange rates in Armenia. It scrapes 
 
 ## 📸 Bot Preview
 
-![Telegram Rate Bot Preview](Telegram_Bot/screenshot/screenshot.jpg)
-*(Shows the `/start` menu, live `/rates`, the guided `/convert` flow, and the `/help` menu)*
+![Telegram Rate Bot Preview](./screenshot/screenshot.jpg)
 
 
 ## ✨ Features
